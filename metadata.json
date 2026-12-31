@@ -1,0 +1,6 @@
+{
+  "name": "Palmyrah Dreams Studio",
+  "description": "Interactive 3D photography studio portfolio and client booking experience based in Jaffna and Colombo, Sri Lanka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
